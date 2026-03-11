@@ -1,0 +1,63 @@
+.hizmetler { background: var(--krem); }
+
+.hizmetler__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.hizmet-karti {
+  background: var(--beyaz);
+  border-radius: 20px;
+  padding: 36px 28px;
+  border: 1px solid var(--sinir);
+  box-shadow: var(--golge);
+  transition: transform 0.3s, box-shadow 0.3s, border-color 0.3s;
+  cursor: pointer;
+}
+
+.hizmet-karti:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--golge-buyuk);
+  border-color: var(--altin);
+}
+
+.hizmet-karti__ikon {
+  font-size: 44px;
+  margin-bottom: 20px;
+  display: block;
+}
+
+.hizmet-karti__baslik {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--lacivert);
+  margin-bottom: 12px;
+}
+
+.hizmet-karti__aciklama {
+  font-size: 14px;
+  color: var(--yazi-mid);
+  line-height: 1.75;
+  margin-bottom: 20px;
+}
+
+.hizmet-karti__link {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--altin);
+  letter-spacing: 0.5px;
+  transition: letter-spacing 0.2s;
+}
+
+.hizmet-karti:hover .hizmet-karti__link {
+  letter-spacing: 1px;
+}
+
+@media (max-width: 900px) {
+  .hizmetler__grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 560px) {
+  .hizmetler__grid { grid-template-columns: 1fr; }
+}

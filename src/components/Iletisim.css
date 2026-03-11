@@ -1,0 +1,207 @@
+.iletisim {
+  background: linear-gradient(135deg, var(--lacivert) 0%, var(--lacivert-mid) 100%);
+}
+
+.iletisim .rozet {
+  background: rgba(201,168,76,0.15);
+  border-color: rgba(201,168,76,0.3);
+}
+
+.iletisim .bolum-baslik { color: var(--beyaz); }
+.iletisim .bolum-aciklama { color: rgba(255,255,255,0.6); }
+
+/* GRID */
+.iletisim__grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: start;
+}
+
+/* KARTLAR */
+.iletisim__kartlar {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.iletisim-karti {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  background: rgba(255,255,255,0.08);
+  border: 1px solid rgba(255,255,255,0.1);
+  border-radius: 16px;
+  padding: 18px 20px;
+  cursor: pointer;
+  transition: all 0.3s;
+  text-align: left;
+  width: 100%;
+  color: var(--beyaz);
+}
+
+.iletisim-karti:hover {
+  background: rgba(255,255,255,0.14);
+  border-color: var(--altin);
+  transform: translateX(6px);
+}
+
+.iletisim-karti--saat {
+  cursor: default !important;
+}
+.iletisim-karti--saat:hover {
+  transform: none;
+  border-color: rgba(255,255,255,0.1);
+}
+
+.iletisim-karti--whatsapp {
+  background: rgba(37,211,102,0.1);
+  border-color: rgba(37,211,102,0.25);
+}
+.iletisim-karti--whatsapp:hover {
+  background: rgba(37,211,102,0.18);
+  border-color: #25D366;
+}
+
+.iletisim-karti__ikon {
+  width: 50px; height: 50px;
+  border-radius: 14px;
+  background: linear-gradient(135deg, var(--altin), #b8922e);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 22px;
+  flex-shrink: 0;
+  box-shadow: 0 4px 16px rgba(201,168,76,0.35);
+}
+
+.iletisim-karti--whatsapp .iletisim-karti__ikon {
+  background: linear-gradient(135deg, #25D366, #128C7E);
+  box-shadow: 0 4px 16px rgba(37,211,102,0.4);
+}
+
+.iletisim-karti__icerik { flex: 1; }
+
+.iletisim-karti__etiket {
+  font-size: 10px;
+  letter-spacing: 2px;
+  color: var(--altin);
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.iletisim-karti__deger {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--beyaz);
+}
+
+.iletisim-karti__hint {
+  font-size: 12px;
+  color: rgba(255,255,255,0.5);
+  margin-top: 3px;
+}
+
+.iletisim-karti__ok {
+  color: var(--altin);
+  font-size: 18px;
+  opacity: 0;
+  transition: opacity 0.2s, transform 0.2s;
+}
+.iletisim-karti:hover .iletisim-karti__ok {
+  opacity: 1;
+  transform: translateX(4px);
+}
+
+/* HARİTA BUTONU */
+.iletisim__harita { display: flex; flex-direction: column; gap: 20px; }
+
+.harita-btn {
+  width: 100%;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  border-radius: 20px;
+  overflow: hidden;
+  transition: transform 0.3s;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.3);
+}
+.harita-btn:hover { transform: scale(1.02); }
+
+.harita-btn__ic {
+  background: linear-gradient(135deg, rgba(255,255,255,0.1), rgba(255,255,255,0.05));
+  border: 1px solid rgba(201,168,76,0.3);
+  border-radius: 20px;
+  height: 300px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  position: relative;
+  backdrop-filter: blur(10px);
+}
+
+.harita-btn__ikon { font-size: 56px; }
+
+.harita-btn__sehir {
+  font-size: 14px;
+  font-weight: 600;
+  color: rgba(255,255,255,0.8);
+  text-align: center;
+  padding: 0 24px;
+  line-height: 1.5;
+}
+
+.harita-btn__ac {
+  background: linear-gradient(135deg, var(--altin), #b8922e);
+  color: var(--lacivert);
+  border-radius: 50px;
+  padding: 10px 24px;
+  font-weight: 700;
+  font-size: 14px;
+  box-shadow: 0 4px 16px rgba(201,168,76,0.4);
+}
+
+.harita-btn__etiket {
+  position: absolute;
+  top: 16px; right: 16px;
+  background: rgba(255,255,255,0.15);
+  border: 1px solid rgba(255,255,255,0.2);
+  border-radius: 8px;
+  padding: 6px 12px;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--altin);
+  backdrop-filter: blur(8px);
+}
+
+/* HIZLI İLETİŞİM */
+.iletisim__hizli {
+  background: rgba(255,255,255,0.07);
+  border: 1px solid rgba(255,255,255,0.1);
+  border-radius: 16px;
+  padding: 24px;
+}
+
+/* WHATSAPP FAB */
+.whatsapp-fab {
+  position: fixed;
+  bottom: 28px; right: 28px;
+  width: 62px; height: 62px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #25D366, #128C7E);
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28px;
+  box-shadow: 0 6px 24px rgba(37,211,102,0.5);
+  transition: transform 0.3s;
+  z-index: 1000;
+}
+.whatsapp-fab:hover { transform: scale(1.1); }
+
+@media (max-width: 900px) {
+  .iletisim__grid { grid-template-columns: 1fr; }
+}

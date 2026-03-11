@@ -1,0 +1,118 @@
+.navbar {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  z-index: 999;
+  background: rgba(15, 30, 61, 0.85);
+  backdrop-filter: blur(16px);
+  border-bottom: 1px solid rgba(201, 168, 76, 0.15);
+  transition: all 0.3s;
+}
+
+.navbar--kaydirilan {
+  background: rgba(15, 30, 61, 0.97);
+  box-shadow: 0 4px 32px rgba(0, 0, 0, 0.25);
+  border-bottom-color: rgba(201, 168, 76, 0.3);
+}
+
+.navbar__ic {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+  height: 72px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* LOGO */
+.navbar__logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+}
+
+.navbar__logo-ikon {
+  width: 42px; height: 42px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, var(--altin), #b8922e);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 20px;
+  box-shadow: 0 4px 16px rgba(201,168,76,0.4);
+}
+
+.navbar__logo-ad {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--beyaz);
+  line-height: 1.1;
+}
+
+.navbar__logo-alt {
+  font-size: 10px;
+  color: var(--altin);
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  opacity: 0.8;
+}
+
+/* MASAÜSTÜ LİNKLER */
+.navbar__linkler {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+.navbar__link {
+  color: rgba(255,255,255,0.75);
+  font-size: 14px;
+  font-weight: 500;
+  text-decoration: none;
+  transition: color 0.2s;
+  padding: 4px 0;
+  border-bottom: 2px solid transparent;
+  transition: all 0.2s;
+}
+
+.navbar__link:hover {
+  color: var(--altin);
+  border-bottom-color: var(--altin);
+}
+
+/* MOBİL HAMBURGER */
+.navbar__hamburger {
+  display: none;
+  background: none;
+  border: none;
+  color: var(--beyaz);
+  font-size: 24px;
+  cursor: pointer;
+  padding: 4px;
+}
+
+/* MOBİL MENU */
+.navbar__mobil-menu {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 16px 24px 24px;
+  border-top: 1px solid rgba(201,168,76,0.2);
+  background: rgba(15, 30, 61, 0.98);
+}
+
+.navbar__mobil-link {
+  color: rgba(255,255,255,0.8);
+  font-size: 16px;
+  font-weight: 500;
+  padding: 10px 0;
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+  transition: color 0.2s;
+}
+
+.navbar__mobil-link:hover { color: var(--altin); }
+
+@media (max-width: 768px) {
+  .navbar__linkler { display: none; }
+  .navbar__hamburger { display: block; }
+}

@@ -1,0 +1,133 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=DM+Sans:wght@300;400;500;600&display=swap');
+
+/* ─── CSS DEĞİŞKENLERİ ─────────────────────────────────────── */
+:root {
+  --lacivert:       #0f1e3d;
+  --lacivert-mid:   #1a3160;
+  --lacivert-light: #243d75;
+  --altin:          #c9a84c;
+  --altin-light:    #e8c87a;
+  --altin-dim:      rgba(201, 168, 76, 0.15);
+  --beyaz:          #ffffff;
+  --krem:           #faf8f4;
+  --yazi:           #0f1e3d;
+  --yazi-mid:       #4a5568;
+  --yazi-acik:      #8892a4;
+  --sinir:          #e8e4da;
+  --kart:           #ffffff;
+  --golge:          0 4px 24px rgba(15, 30, 61, 0.08);
+  --golge-buyuk:    0 16px 48px rgba(15, 30, 61, 0.14);
+}
+
+/* ─── RESET & TEMEL ────────────────────────────────────────── */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; font-size: 16px; }
+body {
+  font-family: 'DM Sans', sans-serif;
+  color: var(--yazi);
+  background: var(--krem);
+  overflow-x: hidden;
+  line-height: 1.6;
+}
+img { max-width: 100%; display: block; }
+a { text-decoration: none; color: inherit; }
+button { font-family: inherit; cursor: pointer; border: none; }
+
+/* ─── ORTAK BUTONLAR ───────────────────────────────────────── */
+.btn-birincil {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: linear-gradient(135deg, var(--altin), #b8922e);
+  color: var(--lacivert);
+  font-weight: 700;
+  font-size: 15px;
+  padding: 14px 30px;
+  border-radius: 50px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s;
+  box-shadow: 0 4px 20px rgba(201, 168, 76, 0.4);
+  text-decoration: none;
+}
+.btn-birincil:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 32px rgba(201, 168, 76, 0.5);
+}
+
+.btn-ikincil {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: transparent;
+  color: var(--altin);
+  font-weight: 600;
+  font-size: 15px;
+  padding: 12px 28px;
+  border-radius: 50px;
+  border: 2px solid var(--altin);
+  cursor: pointer;
+  transition: all 0.3s;
+  text-decoration: none;
+}
+.btn-ikincil:hover {
+  background: var(--altin);
+  color: var(--lacivert);
+  transform: translateY(-2px);
+}
+
+/* ─── BÖLÜM ORTAK ──────────────────────────────────────────── */
+.bolum { padding: 96px 24px; }
+.bolum-ic { max-width: 1200px; margin: 0 auto; }
+.bolum-baslik-wrap { text-align: center; margin-bottom: 64px; }
+
+.rozet {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: var(--altin-dim);
+  color: var(--altin);
+  border: 1px solid rgba(201,168,76,0.3);
+  border-radius: 50px;
+  padding: 6px 18px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  margin-bottom: 20px;
+}
+
+.bolum-baslik {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 42px;
+  font-weight: 700;
+  color: var(--lacivert);
+  line-height: 1.2;
+  margin-bottom: 16px;
+}
+.bolum-baslik span { color: var(--altin); font-style: italic; }
+
+.bolum-aciklama {
+  font-size: 16px;
+  color: var(--yazi-mid);
+  max-width: 520px;
+  margin: 0 auto;
+  line-height: 1.8;
+}
+
+/* ─── SCROLL REVEAL ANİMASYONU ─────────────────────────────── */
+.reveal {
+  opacity: 0;
+  transform: translateY(28px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+.reveal.gorunen {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ─── RESPONSIVE ───────────────────────────────────────────── */
+@media (max-width: 768px) {
+  .bolum { padding: 64px 20px; }
+  .bolum-baslik { font-size: 32px; }
+}

@@ -1,0 +1,112 @@
+.hakkimizda { background: var(--beyaz); }
+
+/* BANNER */
+.hakkimizda__banner {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+  background: linear-gradient(135deg, var(--lacivert), var(--lacivert-mid));
+  border-radius: 24px;
+  padding: 40px;
+  margin-bottom: 80px;
+  box-shadow: 0 16px 48px rgba(15,30,61,0.2);
+}
+
+.hakkimizda__stat { text-align: center; }
+
+.hakkimizda__stat-sayi {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 44px;
+  font-weight: 700;
+  color: var(--altin);
+  line-height: 1;
+}
+
+.hakkimizda__stat-etiket {
+  font-size: 13px;
+  color: rgba(255,255,255,0.65);
+  margin-top: 8px;
+  font-weight: 500;
+}
+
+/* GRİD */
+.hakkimizda__grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 64px;
+  align-items: center;
+}
+
+/* GÖRSEL */
+.hakkimizda__gorsel { position: relative; }
+
+.hakkimizda__gorsel-kart {
+  background: linear-gradient(135deg, var(--lacivert), var(--lacivert-mid));
+  border-radius: 28px;
+  aspect-ratio: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  border: 1px solid rgba(201,168,76,0.2);
+}
+
+.hakkimizda__gorsel-ikon { font-size: 96px; }
+
+.hakkimizda__gorsel-yazi {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 24px;
+  color: var(--beyaz);
+  font-weight: 600;
+}
+
+.hakkimizda__deneyim-badge {
+  position: absolute;
+  bottom: -20px;
+  right: -20px;
+  background: linear-gradient(135deg, var(--lacivert), var(--lacivert-mid));
+  border: 2px solid var(--altin);
+  border-radius: 20px;
+  padding: 20px 24px;
+  text-align: center;
+  box-shadow: 0 8px 32px rgba(15,30,61,0.3);
+}
+
+/* ÖZELLİKLER */
+.hakkimizda__ozellikler {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.hakkimizda__ozellik {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--yazi);
+}
+
+.hakkimizda__ozellik-ikon {
+  width: 28px; height: 28px;
+  border-radius: 8px;
+  background: linear-gradient(135deg, var(--altin), #b8922e);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 13px;
+  color: var(--lacivert);
+  font-weight: 800;
+  flex-shrink: 0;
+  box-shadow: 0 4px 12px rgba(201,168,76,0.35);
+}
+
+@media (max-width: 900px) {
+  .hakkimizda__banner { grid-template-columns: repeat(2, 1fr); }
+  .hakkimizda__grid { grid-template-columns: 1fr; }
+  .hakkimizda__gorsel { display: none; }
+}
+@media (max-width: 560px) {
+  .hakkimizda__banner { grid-template-columns: repeat(2, 1fr); padding: 24px; }
+  .hakkimizda__stat-sayi { font-size: 32px; }
+}
